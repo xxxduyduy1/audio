@@ -1,0 +1,1551 @@
+{
+  "schemaVersion": 1,
+  "packId": "campus-28-voicevox-short-clips-v1",
+  "packName": "校园恋爱综漫 2.8 · 14 桶男女日漫情绪短口癖语音包",
+  "format": "opus",
+  "bitrate": "32kbps",
+  "credits": [
+    "VOICEVOX:WhiteCUL",
+    "VOICEVOX:ナースロボ＿タイプＴ",
+    "VOICEVOX:九州そら",
+    "VOICEVOX:冥鳴ひまり",
+    "VOICEVOX:四国めたん",
+    "VOICEVOX:小夜/SAYO",
+    "VOICEVOX:春日部つむぎ",
+    "VOICEVOX:春歌ナナ",
+    "VOICEVOX:波音リツ",
+    "VOICEVOX:玄野武宏",
+    "VOICEVOX:白上虎太郎",
+    "VOICEVOX:雨晴はう",
+    "VOICEVOX:青山龍星"
+  ],
+  "licenseNote": "Synthesized with VOICEVOX (https://voicevox.hiroshiba.jp/). For built-in non-commercial playback inside SillyTavern card 《校园恋爱综漫 2.8》. See CREDITS.md for full attribution.",
+  "archetypes": {
+    "cool_beauty": {
+      "gender": "female",
+      "label": "高冷冰山 / 知性清冷",
+      "credit": "VOICEVOX:九州そら",
+      "buckets": {
+        "normal": [
+          {
+            "file": "cool_beauty/normal_01.opus",
+            "text": "ええ。",
+            "bytes": 1507
+          },
+          {
+            "file": "cool_beauty/normal_02.opus",
+            "text": "そうね。",
+            "bytes": 3241
+          },
+          {
+            "file": "cool_beauty/normal_03.opus",
+            "text": "ふむ……",
+            "bytes": 2119
+          }
+        ],
+        "happy": [
+          {
+            "file": "cool_beauty/happy_01.opus",
+            "text": "ふふっ。",
+            "bytes": 2147
+          },
+          {
+            "file": "cool_beauty/happy_02.opus",
+            "text": "悪くないわね。",
+            "bytes": 6106
+          },
+          {
+            "file": "cool_beauty/happy_03.opus",
+            "text": "ありがとう。",
+            "bytes": 5122
+          }
+        ],
+        "shy": [
+          {
+            "file": "cool_beauty/shy_01.opus",
+            "text": "べ、別に……",
+            "bytes": 10887
+          },
+          {
+            "file": "cool_beauty/shy_02.opus",
+            "text": "ちょ、ちょっと……",
+            "bytes": 12214
+          },
+          {
+            "file": "cool_beauty/shy_03.opus",
+            "text": "もう……",
+            "bytes": 2504
+          }
+        ],
+        "angry": [
+          {
+            "file": "cool_beauty/angry_01.opus",
+            "text": "ふんっ。",
+            "bytes": 1350
+          },
+          {
+            "file": "cool_beauty/angry_02.opus",
+            "text": "バカね。",
+            "bytes": 3630
+          },
+          {
+            "file": "cool_beauty/angry_03.opus",
+            "text": "いい加減にして。",
+            "bytes": 7324
+          }
+        ],
+        "surprise": [
+          {
+            "file": "cool_beauty/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 635
+          },
+          {
+            "file": "cool_beauty/surprise_02.opus",
+            "text": "なっ……！",
+            "bytes": 1054
+          },
+          {
+            "file": "cool_beauty/surprise_03.opus",
+            "text": "まさか……",
+            "bytes": 2708
+          }
+        ],
+        "sad": [
+          {
+            "file": "cool_beauty/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 2042
+          },
+          {
+            "file": "cool_beauty/sad_02.opus",
+            "text": "そう……",
+            "bytes": 2687
+          },
+          {
+            "file": "cool_beauty/sad_03.opus",
+            "text": "ごめんなさい……",
+            "bytes": 4759
+          }
+        ]
+      }
+    },
+    "genki_sweet": {
+      "gender": "female",
+      "label": "元气甜美 / 阳光少女",
+      "credit": "VOICEVOX:春日部つむぎ",
+      "buckets": {
+        "normal": [
+          {
+            "file": "genki_sweet/normal_01.opus",
+            "text": "うんっ！",
+            "bytes": 1298
+          },
+          {
+            "file": "genki_sweet/normal_02.opus",
+            "text": "ねえねえ！",
+            "bytes": 2101
+          },
+          {
+            "file": "genki_sweet/normal_03.opus",
+            "text": "あ、そっか！",
+            "bytes": 5722
+          }
+        ],
+        "happy": [
+          {
+            "file": "genki_sweet/happy_01.opus",
+            "text": "えへへっ！",
+            "bytes": 2684
+          },
+          {
+            "file": "genki_sweet/happy_02.opus",
+            "text": "やったー！",
+            "bytes": 2227
+          },
+          {
+            "file": "genki_sweet/happy_03.opus",
+            "text": "わーい、ありがとう！",
+            "bytes": 5276
+          }
+        ],
+        "shy": [
+          {
+            "file": "genki_sweet/shy_01.opus",
+            "text": "うぅ……",
+            "bytes": 1111
+          },
+          {
+            "file": "genki_sweet/shy_02.opus",
+            "text": "も、もうっ！",
+            "bytes": 3331
+          },
+          {
+            "file": "genki_sweet/shy_03.opus",
+            "text": "て、照れるじゃん……",
+            "bytes": 4918
+          }
+        ],
+        "angry": [
+          {
+            "file": "genki_sweet/angry_01.opus",
+            "text": "もうっ、バカ！",
+            "bytes": 4428
+          },
+          {
+            "file": "genki_sweet/angry_02.opus",
+            "text": "ちょっとー！",
+            "bytes": 2154
+          },
+          {
+            "file": "genki_sweet/angry_03.opus",
+            "text": "むぅっ！",
+            "bytes": 1077
+          }
+        ],
+        "surprise": [
+          {
+            "file": "genki_sweet/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 1341
+          },
+          {
+            "file": "genki_sweet/surprise_02.opus",
+            "text": "うそっ！？",
+            "bytes": 1961
+          },
+          {
+            "file": "genki_sweet/surprise_03.opus",
+            "text": "わわっ！",
+            "bytes": 2125
+          }
+        ],
+        "sad": [
+          {
+            "file": "genki_sweet/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1244
+          },
+          {
+            "file": "genki_sweet/sad_02.opus",
+            "text": "えぇ……",
+            "bytes": 1564
+          },
+          {
+            "file": "genki_sweet/sad_03.opus",
+            "text": "ごめんね……",
+            "bytes": 2796
+          }
+        ]
+      }
+    },
+    "tsundere_petite": {
+      "gender": "female",
+      "label": "傲娇短气 / 娇小少女",
+      "credit": "VOICEVOX:四国めたん",
+      "buckets": {
+        "normal": [
+          {
+            "file": "tsundere_petite/normal_01.opus",
+            "text": "ふーん。",
+            "bytes": 1535
+          },
+          {
+            "file": "tsundere_petite/normal_02.opus",
+            "text": "何よ。",
+            "bytes": 2279
+          },
+          {
+            "file": "tsundere_petite/normal_03.opus",
+            "text": "まあ、いいけど。",
+            "bytes": 6462
+          }
+        ],
+        "happy": [
+          {
+            "file": "tsundere_petite/happy_01.opus",
+            "text": "ふふっ。",
+            "bytes": 1712
+          },
+          {
+            "file": "tsundere_petite/happy_02.opus",
+            "text": "ま、まあ嬉しいけど。",
+            "bytes": 7215
+          },
+          {
+            "file": "tsundere_petite/happy_03.opus",
+            "text": "ありがとっ。",
+            "bytes": 2665
+          }
+        ],
+        "shy": [
+          {
+            "file": "tsundere_petite/shy_01.opus",
+            "text": "べ、別にっ！",
+            "bytes": 5118
+          },
+          {
+            "file": "tsundere_petite/shy_02.opus",
+            "text": "勘違いしないでよねっ！",
+            "bytes": 6244
+          },
+          {
+            "file": "tsundere_petite/shy_03.opus",
+            "text": "うぅ……バカっ。",
+            "bytes": 5348
+          }
+        ],
+        "angry": [
+          {
+            "file": "tsundere_petite/angry_01.opus",
+            "text": "ふんっ！",
+            "bytes": 1163
+          },
+          {
+            "file": "tsundere_petite/angry_02.opus",
+            "text": "バカっ！",
+            "bytes": 1460
+          },
+          {
+            "file": "tsundere_petite/angry_03.opus",
+            "text": "うるさいっ！",
+            "bytes": 2100
+          }
+        ],
+        "surprise": [
+          {
+            "file": "tsundere_petite/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 1129
+          },
+          {
+            "file": "tsundere_petite/surprise_02.opus",
+            "text": "なっ、何よっ！？",
+            "bytes": 5363
+          },
+          {
+            "file": "tsundere_petite/surprise_03.opus",
+            "text": "ひゃっ！？",
+            "bytes": 1152
+          }
+        ],
+        "sad": [
+          {
+            "file": "tsundere_petite/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1583
+          },
+          {
+            "file": "tsundere_petite/sad_02.opus",
+            "text": "……そっか。",
+            "bytes": 2390
+          },
+          {
+            "file": "tsundere_petite/sad_03.opus",
+            "text": "……ごめん。",
+            "bytes": 2026
+          }
+        ]
+      }
+    },
+    "gentle_angel": {
+      "gender": "female",
+      "label": "温柔天使 / 清楚系",
+      "credit": "VOICEVOX:雨晴はう",
+      "buckets": {
+        "normal": [
+          {
+            "file": "gentle_angel/normal_01.opus",
+            "text": "はい。",
+            "bytes": 1851
+          },
+          {
+            "file": "gentle_angel/normal_02.opus",
+            "text": "あの……",
+            "bytes": 1606
+          },
+          {
+            "file": "gentle_angel/normal_03.opus",
+            "text": "そうですね。",
+            "bytes": 3369
+          }
+        ],
+        "happy": [
+          {
+            "file": "gentle_angel/happy_01.opus",
+            "text": "ふふっ。",
+            "bytes": 2046
+          },
+          {
+            "file": "gentle_angel/happy_02.opus",
+            "text": "嬉しいです。",
+            "bytes": 3617
+          },
+          {
+            "file": "gentle_angel/happy_03.opus",
+            "text": "ありがとうございます。",
+            "bytes": 5970
+          }
+        ],
+        "shy": [
+          {
+            "file": "gentle_angel/shy_01.opus",
+            "text": "あっ……もう……",
+            "bytes": 3759
+          },
+          {
+            "file": "gentle_angel/shy_02.opus",
+            "text": "はずかしいです……",
+            "bytes": 4320
+          },
+          {
+            "file": "gentle_angel/shy_03.opus",
+            "text": "うぅ……",
+            "bytes": 1546
+          }
+        ],
+        "angry": [
+          {
+            "file": "gentle_angel/angry_01.opus",
+            "text": "もうっ、だめですよ。",
+            "bytes": 5525
+          },
+          {
+            "file": "gentle_angel/angry_02.opus",
+            "text": "こらっ。",
+            "bytes": 1931
+          },
+          {
+            "file": "gentle_angel/angry_03.opus",
+            "text": "ぷんっ。",
+            "bytes": 1462
+          }
+        ],
+        "surprise": [
+          {
+            "file": "gentle_angel/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 1353
+          },
+          {
+            "file": "gentle_angel/surprise_02.opus",
+            "text": "わっ……！",
+            "bytes": 1551
+          },
+          {
+            "file": "gentle_angel/surprise_03.opus",
+            "text": "ほんとうですか！？",
+            "bytes": 4420
+          }
+        ],
+        "sad": [
+          {
+            "file": "gentle_angel/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1520
+          },
+          {
+            "file": "gentle_angel/sad_02.opus",
+            "text": "ごめんなさい……",
+            "bytes": 4084
+          },
+          {
+            "file": "gentle_angel/sad_03.opus",
+            "text": "そんな……",
+            "bytes": 2428
+          }
+        ]
+      }
+    },
+    "husky_cool": {
+      "gender": "female",
+      "label": "低冷帅气 / 酷系女子",
+      "credit": "VOICEVOX:波音リツ",
+      "buckets": {
+        "normal": [
+          {
+            "file": "husky_cool/normal_01.opus",
+            "text": "ふん。",
+            "bytes": 1320
+          },
+          {
+            "file": "husky_cool/normal_02.opus",
+            "text": "悪くないな。",
+            "bytes": 3179
+          },
+          {
+            "file": "husky_cool/normal_03.opus",
+            "text": "そうか。",
+            "bytes": 2180
+          }
+        ],
+        "happy": [
+          {
+            "file": "husky_cool/happy_01.opus",
+            "text": "ふっ……",
+            "bytes": 960
+          },
+          {
+            "file": "husky_cool/happy_02.opus",
+            "text": "へえ、やるじゃん。",
+            "bytes": 5045
+          },
+          {
+            "file": "husky_cool/happy_03.opus",
+            "text": "ありがとな。",
+            "bytes": 2890
+          }
+        ],
+        "shy": [
+          {
+            "file": "husky_cool/shy_01.opus",
+            "text": "べ、別に……",
+            "bytes": 4635
+          },
+          {
+            "file": "husky_cool/shy_02.opus",
+            "text": "うるせえな……",
+            "bytes": 2933
+          },
+          {
+            "file": "husky_cool/shy_03.opus",
+            "text": "ちっ……もういい。",
+            "bytes": 4986
+          }
+        ],
+        "angry": [
+          {
+            "file": "husky_cool/angry_01.opus",
+            "text": "おいっ！",
+            "bytes": 1156
+          },
+          {
+            "file": "husky_cool/angry_02.opus",
+            "text": "バカかお前。",
+            "bytes": 2953
+          },
+          {
+            "file": "husky_cool/angry_03.opus",
+            "text": "ふざけんなよ。",
+            "bytes": 3046
+          }
+        ],
+        "surprise": [
+          {
+            "file": "husky_cool/surprise_01.opus",
+            "text": "はっ！？",
+            "bytes": 910
+          },
+          {
+            "file": "husky_cool/surprise_02.opus",
+            "text": "なっ……！",
+            "bytes": 1021
+          },
+          {
+            "file": "husky_cool/surprise_03.opus",
+            "text": "マジかよ……",
+            "bytes": 2555
+          }
+        ],
+        "sad": [
+          {
+            "file": "husky_cool/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1500
+          },
+          {
+            "file": "husky_cool/sad_02.opus",
+            "text": "……悪かったな。",
+            "bytes": 3288
+          },
+          {
+            "file": "husky_cool/sad_03.opus",
+            "text": "ちっ……",
+            "bytes": 1224
+          }
+        ]
+      }
+    },
+    "warm_idol": {
+      "gender": "female",
+      "label": "暖心上品 / 亲和治愈",
+      "credit": "VOICEVOX:春歌ナナ",
+      "buckets": {
+        "normal": [
+          {
+            "file": "warm_idol/normal_01.opus",
+            "text": "うん。",
+            "bytes": 1809
+          },
+          {
+            "file": "warm_idol/normal_02.opus",
+            "text": "ねえ？",
+            "bytes": 2837
+          },
+          {
+            "file": "warm_idol/normal_03.opus",
+            "text": "そうなんだね。",
+            "bytes": 3388
+          }
+        ],
+        "happy": [
+          {
+            "file": "warm_idol/happy_01.opus",
+            "text": "ふふっ、よかった！",
+            "bytes": 4489
+          },
+          {
+            "file": "warm_idol/happy_02.opus",
+            "text": "えへへ、ありがとう！",
+            "bytes": 7543
+          },
+          {
+            "file": "warm_idol/happy_03.opus",
+            "text": "わぁ、素敵！",
+            "bytes": 4699
+          }
+        ],
+        "shy": [
+          {
+            "file": "warm_idol/shy_01.opus",
+            "text": "も、もう……",
+            "bytes": 4186
+          },
+          {
+            "file": "warm_idol/shy_02.opus",
+            "text": "やだなぁ……",
+            "bytes": 2746
+          },
+          {
+            "file": "warm_idol/shy_03.opus",
+            "text": "えへ……照れるよ。",
+            "bytes": 6172
+          }
+        ],
+        "angry": [
+          {
+            "file": "warm_idol/angry_01.opus",
+            "text": "もうっ、だめだよ！",
+            "bytes": 5017
+          },
+          {
+            "file": "warm_idol/angry_02.opus",
+            "text": "ふんっ！",
+            "bytes": 1494
+          },
+          {
+            "file": "warm_idol/angry_03.opus",
+            "text": "ちょっとぉ！",
+            "bytes": 2715
+          }
+        ],
+        "surprise": [
+          {
+            "file": "warm_idol/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 992
+          },
+          {
+            "file": "warm_idol/surprise_02.opus",
+            "text": "わわっ！",
+            "bytes": 1746
+          },
+          {
+            "file": "warm_idol/surprise_03.opus",
+            "text": "ほんとに！？",
+            "bytes": 3169
+          }
+        ],
+        "sad": [
+          {
+            "file": "warm_idol/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 2061
+          },
+          {
+            "file": "warm_idol/sad_02.opus",
+            "text": "そっか……",
+            "bytes": 2410
+          },
+          {
+            "file": "warm_idol/sad_03.opus",
+            "text": "ごめんね……",
+            "bytes": 3656
+          }
+        ]
+      }
+    },
+    "ojou_curious": {
+      "gender": "female",
+      "label": "好奇大家闺秀 / 敬语系",
+      "credit": "VOICEVOX:WhiteCUL",
+      "buckets": {
+        "normal": [
+          {
+            "file": "ojou_curious/normal_01.opus",
+            "text": "はい。",
+            "bytes": 1352
+          },
+          {
+            "file": "ojou_curious/normal_02.opus",
+            "text": "あら？",
+            "bytes": 2186
+          },
+          {
+            "file": "ojou_curious/normal_03.opus",
+            "text": "なるほど。",
+            "bytes": 2845
+          }
+        ],
+        "happy": [
+          {
+            "file": "ojou_curious/happy_01.opus",
+            "text": "ふふっ、素敵ですね。",
+            "bytes": 6079
+          },
+          {
+            "file": "ojou_curious/happy_02.opus",
+            "text": "嬉しいですわ。",
+            "bytes": 4207
+          },
+          {
+            "file": "ojou_curious/happy_03.opus",
+            "text": "ありがとうございます！",
+            "bytes": 6147
+          }
+        ],
+        "shy": [
+          {
+            "file": "ojou_curious/shy_01.opus",
+            "text": "あっ……もう……",
+            "bytes": 4465
+          },
+          {
+            "file": "ojou_curious/shy_02.opus",
+            "text": "そ、そんな……",
+            "bytes": 5018
+          },
+          {
+            "file": "ojou_curious/shy_03.opus",
+            "text": "お恥ずかしいです……",
+            "bytes": 5537
+          }
+        ],
+        "angry": [
+          {
+            "file": "ojou_curious/angry_01.opus",
+            "text": "いけませんわ！",
+            "bytes": 3772
+          },
+          {
+            "file": "ojou_curious/angry_02.opus",
+            "text": "もうっ！",
+            "bytes": 1502
+          },
+          {
+            "file": "ojou_curious/angry_03.opus",
+            "text": "ちょっと待ってください！",
+            "bytes": 5405
+          }
+        ],
+        "surprise": [
+          {
+            "file": "ojou_curious/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 780
+          },
+          {
+            "file": "ojou_curious/surprise_02.opus",
+            "text": "まあっ！？",
+            "bytes": 1272
+          },
+          {
+            "file": "ojou_curious/surprise_03.opus",
+            "text": "本当ですか！？",
+            "bytes": 4346
+          }
+        ],
+        "sad": [
+          {
+            "file": "ojou_curious/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1233
+          },
+          {
+            "file": "ojou_curious/sad_02.opus",
+            "text": "うぅ……",
+            "bytes": 1125
+          },
+          {
+            "file": "ojou_curious/sad_03.opus",
+            "text": "すみません……",
+            "bytes": 3681
+          }
+        ]
+      }
+    },
+    "ojou_haughty": {
+      "gender": "female",
+      "label": "高贵大小姐 / 毒舌优雅",
+      "credit": "VOICEVOX:冥鳴ひまり",
+      "buckets": {
+        "normal": [
+          {
+            "file": "ojou_haughty/normal_01.opus",
+            "text": "そうですわね。",
+            "bytes": 3602
+          },
+          {
+            "file": "ojou_haughty/normal_02.opus",
+            "text": "ふーん。",
+            "bytes": 1586
+          },
+          {
+            "file": "ojou_haughty/normal_03.opus",
+            "text": "当然ですわ。",
+            "bytes": 3699
+          }
+        ],
+        "happy": [
+          {
+            "file": "ojou_haughty/happy_01.opus",
+            "text": "ふふっ。",
+            "bytes": 1300
+          },
+          {
+            "file": "ojou_haughty/happy_02.opus",
+            "text": "悪くないですわね。",
+            "bytes": 4972
+          },
+          {
+            "file": "ojou_haughty/happy_03.opus",
+            "text": "感謝なさい。",
+            "bytes": 3300
+          }
+        ],
+        "shy": [
+          {
+            "file": "ojou_haughty/shy_01.opus",
+            "text": "べ、別にっ……",
+            "bytes": 4871
+          },
+          {
+            "file": "ojou_haughty/shy_02.opus",
+            "text": "な、何見てるのよ……",
+            "bytes": 6111
+          },
+          {
+            "file": "ojou_haughty/shy_03.opus",
+            "text": "もう、知りませんわ！",
+            "bytes": 6263
+          }
+        ],
+        "angry": [
+          {
+            "file": "ojou_haughty/angry_01.opus",
+            "text": "ふんっ！",
+            "bytes": 1057
+          },
+          {
+            "file": "ojou_haughty/angry_02.opus",
+            "text": "無礼ですわよ！",
+            "bytes": 3626
+          },
+          {
+            "file": "ojou_haughty/angry_03.opus",
+            "text": "バカなの？",
+            "bytes": 2937
+          }
+        ],
+        "surprise": [
+          {
+            "file": "ojou_haughty/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 959
+          },
+          {
+            "file": "ojou_haughty/surprise_02.opus",
+            "text": "あらっ！？",
+            "bytes": 1274
+          },
+          {
+            "file": "ojou_haughty/surprise_03.opus",
+            "text": "なっ……！",
+            "bytes": 1005
+          }
+        ],
+        "sad": [
+          {
+            "file": "ojou_haughty/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1249
+          },
+          {
+            "file": "ojou_haughty/sad_02.opus",
+            "text": "……まあ、いいわ。",
+            "bytes": 5078
+          },
+          {
+            "file": "ojou_haughty/sad_03.opus",
+            "text": "……ごめんなさい。",
+            "bytes": 3522
+          }
+        ]
+      }
+    },
+    "playful_tease": {
+      "gender": "female",
+      "label": "小恶魔 / 轻快俏皮",
+      "credit": "VOICEVOX:小夜/SAYO",
+      "buckets": {
+        "normal": [
+          {
+            "file": "playful_tease/normal_01.opus",
+            "text": "ねぇねぇ。",
+            "bytes": 2648
+          },
+          {
+            "file": "playful_tease/normal_02.opus",
+            "text": "ふーん？",
+            "bytes": 2725
+          },
+          {
+            "file": "playful_tease/normal_03.opus",
+            "text": "あはっ。",
+            "bytes": 1920
+          }
+        ],
+        "happy": [
+          {
+            "file": "playful_tease/happy_01.opus",
+            "text": "ふふっ♪",
+            "bytes": 1596
+          },
+          {
+            "file": "playful_tease/happy_02.opus",
+            "text": "えへへっ！",
+            "bytes": 2722
+          },
+          {
+            "file": "playful_tease/happy_03.opus",
+            "text": "やったぁ！",
+            "bytes": 3042
+          }
+        ],
+        "shy": [
+          {
+            "file": "playful_tease/shy_01.opus",
+            "text": "うぅ……",
+            "bytes": 1290
+          },
+          {
+            "file": "playful_tease/shy_02.opus",
+            "text": "も、もうっ！",
+            "bytes": 4783
+          },
+          {
+            "file": "playful_tease/shy_03.opus",
+            "text": "ズルいよぉ……",
+            "bytes": 3133
+          }
+        ],
+        "angry": [
+          {
+            "file": "playful_tease/angry_01.opus",
+            "text": "ぷんっ！",
+            "bytes": 1780
+          },
+          {
+            "file": "playful_tease/angry_02.opus",
+            "text": "バカっ！",
+            "bytes": 1935
+          },
+          {
+            "file": "playful_tease/angry_03.opus",
+            "text": "ちょっとぉ！",
+            "bytes": 2879
+          }
+        ],
+        "surprise": [
+          {
+            "file": "playful_tease/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 1032
+          },
+          {
+            "file": "playful_tease/surprise_02.opus",
+            "text": "わっ！？",
+            "bytes": 1011
+          },
+          {
+            "file": "playful_tease/surprise_03.opus",
+            "text": "まじで！？",
+            "bytes": 3067
+          }
+        ],
+        "sad": [
+          {
+            "file": "playful_tease/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 2034
+          },
+          {
+            "file": "playful_tease/sad_02.opus",
+            "text": "しょんぼり……",
+            "bytes": 3286
+          },
+          {
+            "file": "playful_tease/sad_03.opus",
+            "text": "ごめんね……",
+            "bytes": 3233
+          }
+        ]
+      }
+    },
+    "quiet_kuudere": {
+      "gender": "female",
+      "label": "三无静谧 / 轻声内向",
+      "credit": "VOICEVOX:ナースロボ＿タイプＴ",
+      "buckets": {
+        "normal": [
+          {
+            "file": "quiet_kuudere/normal_01.opus",
+            "text": "……うん。",
+            "bytes": 1877
+          },
+          {
+            "file": "quiet_kuudere/normal_02.opus",
+            "text": "……そう。",
+            "bytes": 2100
+          },
+          {
+            "file": "quiet_kuudere/normal_03.opus",
+            "text": "……あの。",
+            "bytes": 2027
+          }
+        ],
+        "happy": [
+          {
+            "file": "quiet_kuudere/happy_01.opus",
+            "text": "……ふふ。",
+            "bytes": 1663
+          },
+          {
+            "file": "quiet_kuudere/happy_02.opus",
+            "text": "……うれしい。",
+            "bytes": 2657
+          },
+          {
+            "file": "quiet_kuudere/happy_03.opus",
+            "text": "……ありがとう。",
+            "bytes": 3246
+          }
+        ],
+        "shy": [
+          {
+            "file": "quiet_kuudere/shy_01.opus",
+            "text": "……うぅ。",
+            "bytes": 1686
+          },
+          {
+            "file": "quiet_kuudere/shy_02.opus",
+            "text": "……やだ。",
+            "bytes": 2184
+          },
+          {
+            "file": "quiet_kuudere/shy_03.opus",
+            "text": "……はずかしい。",
+            "bytes": 3715
+          }
+        ],
+        "angry": [
+          {
+            "file": "quiet_kuudere/angry_01.opus",
+            "text": "……むぅ。",
+            "bytes": 1590
+          },
+          {
+            "file": "quiet_kuudere/angry_02.opus",
+            "text": "……バカ。",
+            "bytes": 1928
+          },
+          {
+            "file": "quiet_kuudere/angry_03.opus",
+            "text": "……だめ。",
+            "bytes": 2018
+          }
+        ],
+        "surprise": [
+          {
+            "file": "quiet_kuudere/surprise_01.opus",
+            "text": "……えっ？",
+            "bytes": 1649
+          },
+          {
+            "file": "quiet_kuudere/surprise_02.opus",
+            "text": "……わっ。",
+            "bytes": 1117
+          },
+          {
+            "file": "quiet_kuudere/surprise_03.opus",
+            "text": "……うそ。",
+            "bytes": 2158
+          }
+        ],
+        "sad": [
+          {
+            "file": "quiet_kuudere/sad_01.opus",
+            "text": "……はぁ。",
+            "bytes": 2146
+          },
+          {
+            "file": "quiet_kuudere/sad_02.opus",
+            "text": "……ごめん。",
+            "bytes": 2661
+          },
+          {
+            "file": "quiet_kuudere/sad_03.opus",
+            "text": "……そっか。",
+            "bytes": 2928
+          }
+        ]
+      }
+    },
+    "mature_oneesan": {
+      "gender": "female",
+      "label": "成熟御姐 / 教师大姐姐",
+      "credit": "VOICEVOX:波音リツ",
+      "buckets": {
+        "normal": [
+          {
+            "file": "mature_oneesan/normal_01.opus",
+            "text": "あら。",
+            "bytes": 1523
+          },
+          {
+            "file": "mature_oneesan/normal_02.opus",
+            "text": "ええ、そうね。",
+            "bytes": 6614
+          },
+          {
+            "file": "mature_oneesan/normal_03.opus",
+            "text": "ふふ、なるほど。",
+            "bytes": 5704
+          }
+        ],
+        "happy": [
+          {
+            "file": "mature_oneesan/happy_01.opus",
+            "text": "ふふっ。",
+            "bytes": 1417
+          },
+          {
+            "file": "mature_oneesan/happy_02.opus",
+            "text": "いい子ね。",
+            "bytes": 2889
+          },
+          {
+            "file": "mature_oneesan/happy_03.opus",
+            "text": "ありがとう。",
+            "bytes": 2966
+          }
+        ],
+        "shy": [
+          {
+            "file": "mature_oneesan/shy_01.opus",
+            "text": "あら……もう。",
+            "bytes": 5017
+          },
+          {
+            "file": "mature_oneesan/shy_02.opus",
+            "text": "からかわないで。",
+            "bytes": 4346
+          },
+          {
+            "file": "mature_oneesan/shy_03.opus",
+            "text": "ちょっと……",
+            "bytes": 2359
+          }
+        ],
+        "angry": [
+          {
+            "file": "mature_oneesan/angry_01.opus",
+            "text": "こらっ。",
+            "bytes": 1447
+          },
+          {
+            "file": "mature_oneesan/angry_02.opus",
+            "text": "いい加減になさい。",
+            "bytes": 4933
+          },
+          {
+            "file": "mature_oneesan/angry_03.opus",
+            "text": "ふんっ。",
+            "bytes": 1307
+          }
+        ],
+        "surprise": [
+          {
+            "file": "mature_oneesan/surprise_01.opus",
+            "text": "あらっ！？",
+            "bytes": 1566
+          },
+          {
+            "file": "mature_oneesan/surprise_02.opus",
+            "text": "えっ……！",
+            "bytes": 832
+          },
+          {
+            "file": "mature_oneesan/surprise_03.opus",
+            "text": "まさか……",
+            "bytes": 2560
+          }
+        ],
+        "sad": [
+          {
+            "file": "mature_oneesan/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1288
+          },
+          {
+            "file": "mature_oneesan/sad_02.opus",
+            "text": "やれやれね……",
+            "bytes": 3777
+          },
+          {
+            "file": "mature_oneesan/sad_03.opus",
+            "text": "ごめんなさいね……",
+            "bytes": 4494
+          }
+        ]
+      }
+    },
+    "male_youth": {
+      "gender": "male",
+      "label": "少年青年 / 男生通用",
+      "credit": "VOICEVOX:玄野武宏",
+      "buckets": {
+        "normal": [
+          {
+            "file": "male_youth/normal_01.opus",
+            "text": "ああ。",
+            "bytes": 1188
+          },
+          {
+            "file": "male_youth/normal_02.opus",
+            "text": "そうだな。",
+            "bytes": 2101
+          },
+          {
+            "file": "male_youth/normal_03.opus",
+            "text": "おい。",
+            "bytes": 1251
+          }
+        ],
+        "happy": [
+          {
+            "file": "male_youth/happy_01.opus",
+            "text": "へへっ。",
+            "bytes": 965
+          },
+          {
+            "file": "male_youth/happy_02.opus",
+            "text": "よかったな！",
+            "bytes": 2749
+          },
+          {
+            "file": "male_youth/happy_03.opus",
+            "text": "サンキューな。",
+            "bytes": 2420
+          }
+        ],
+        "shy": [
+          {
+            "file": "male_youth/shy_01.opus",
+            "text": "な、なんだよ……",
+            "bytes": 4371
+          },
+          {
+            "file": "male_youth/shy_02.opus",
+            "text": "べ、別に……",
+            "bytes": 4332
+          },
+          {
+            "file": "male_youth/shy_03.opus",
+            "text": "うるせぇな……",
+            "bytes": 2721
+          }
+        ],
+        "angry": [
+          {
+            "file": "male_youth/angry_01.opus",
+            "text": "おいっ！",
+            "bytes": 1064
+          },
+          {
+            "file": "male_youth/angry_02.opus",
+            "text": "ふざけんなよ！",
+            "bytes": 2636
+          },
+          {
+            "file": "male_youth/angry_03.opus",
+            "text": "ちっ！",
+            "bytes": 752
+          }
+        ],
+        "surprise": [
+          {
+            "file": "male_youth/surprise_01.opus",
+            "text": "えっ！？",
+            "bytes": 652
+          },
+          {
+            "file": "male_youth/surprise_02.opus",
+            "text": "なっ……！",
+            "bytes": 843
+          },
+          {
+            "file": "male_youth/surprise_03.opus",
+            "text": "マジかよ！？",
+            "bytes": 2946
+          }
+        ],
+        "sad": [
+          {
+            "file": "male_youth/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 1652
+          },
+          {
+            "file": "male_youth/sad_02.opus",
+            "text": "悪かったよ……",
+            "bytes": 3933
+          },
+          {
+            "file": "male_youth/sad_03.opus",
+            "text": "……そっか。",
+            "bytes": 2802
+          }
+        ]
+      }
+    },
+    "male_cool": {
+      "gender": "male",
+      "label": "低沉男神 / 成熟男配",
+      "credit": "VOICEVOX:青山龍星",
+      "buckets": {
+        "normal": [
+          {
+            "file": "male_cool/normal_01.opus",
+            "text": "そうか。",
+            "bytes": 2384
+          },
+          {
+            "file": "male_cool/normal_02.opus",
+            "text": "なるほどな。",
+            "bytes": 3054
+          },
+          {
+            "file": "male_cool/normal_03.opus",
+            "text": "ああ。",
+            "bytes": 1551
+          }
+        ],
+        "happy": [
+          {
+            "file": "male_cool/happy_01.opus",
+            "text": "ふっ……",
+            "bytes": 1627
+          },
+          {
+            "file": "male_cool/happy_02.opus",
+            "text": "悪くない。",
+            "bytes": 2574
+          },
+          {
+            "file": "male_cool/happy_03.opus",
+            "text": "助かったよ。",
+            "bytes": 3353
+          }
+        ],
+        "shy": [
+          {
+            "file": "male_cool/shy_01.opus",
+            "text": "……別に。",
+            "bytes": 2247
+          },
+          {
+            "file": "male_cool/shy_02.opus",
+            "text": "……気にするな。",
+            "bytes": 3571
+          },
+          {
+            "file": "male_cool/shy_03.opus",
+            "text": "……やれやれ。",
+            "bytes": 2787
+          }
+        ],
+        "angry": [
+          {
+            "file": "male_cool/angry_01.opus",
+            "text": "おい。",
+            "bytes": 1516
+          },
+          {
+            "file": "male_cool/angry_02.opus",
+            "text": "いい加減にしろ。",
+            "bytes": 5398
+          },
+          {
+            "file": "male_cool/angry_03.opus",
+            "text": "ちっ……",
+            "bytes": 1708
+          }
+        ],
+        "surprise": [
+          {
+            "file": "male_cool/surprise_01.opus",
+            "text": "何だと！？",
+            "bytes": 3288
+          },
+          {
+            "file": "male_cool/surprise_02.opus",
+            "text": "なっ……！",
+            "bytes": 1826
+          },
+          {
+            "file": "male_cool/surprise_03.opus",
+            "text": "まさか……",
+            "bytes": 2307
+          }
+        ],
+        "sad": [
+          {
+            "file": "male_cool/sad_01.opus",
+            "text": "はぁ……",
+            "bytes": 2664
+          },
+          {
+            "file": "male_cool/sad_02.opus",
+            "text": "すまない……",
+            "bytes": 2779
+          },
+          {
+            "file": "male_cool/sad_03.opus",
+            "text": "……そうか。",
+            "bytes": 2674
+          }
+        ]
+      }
+    },
+    "male_genki": {
+      "gender": "male",
+      "label": "元气少年 / 活跃男同学",
+      "credit": "VOICEVOX:白上虎太郎",
+      "buckets": {
+        "normal": [
+          {
+            "file": "male_genki/normal_01.opus",
+            "text": "うんっ！",
+            "bytes": 1272
+          },
+          {
+            "file": "male_genki/normal_02.opus",
+            "text": "ねえねえ！",
+            "bytes": 2739
+          },
+          {
+            "file": "male_genki/normal_03.opus",
+            "text": "そっか！",
+            "bytes": 2346
+          }
+        ],
+        "happy": [
+          {
+            "file": "male_genki/happy_01.opus",
+            "text": "やったー！",
+            "bytes": 3294
+          },
+          {
+            "file": "male_genki/happy_02.opus",
+            "text": "わーい！",
+            "bytes": 2376
+          },
+          {
+            "file": "male_genki/happy_03.opus",
+            "text": "ありがとうっ！",
+            "bytes": 3465
+          }
+        ],
+        "shy": [
+          {
+            "file": "male_genki/shy_01.opus",
+            "text": "えっ、あ……",
+            "bytes": 6003
+          },
+          {
+            "file": "male_genki/shy_02.opus",
+            "text": "も、もうっ……",
+            "bytes": 5288
+          },
+          {
+            "file": "male_genki/shy_03.opus",
+            "text": "はずかしいよ……",
+            "bytes": 4300
+          }
+        ],
+        "angry": [
+          {
+            "file": "male_genki/angry_01.opus",
+            "text": "こらっ！",
+            "bytes": 1520
+          },
+          {
+            "file": "male_genki/angry_02.opus",
+            "text": "ダメだよっ！",
+            "bytes": 2812
+          },
+          {
+            "file": "male_genki/angry_03.opus",
+            "text": "もうっ！",
+            "bytes": 2018
+          }
+        ],
+        "surprise": [
+          {
+            "file": "male_genki/surprise_01.opus",
+            "text": "えぇっ！？",
+            "bytes": 2641
+          },
+          {
+            "file": "male_genki/surprise_02.opus",
+            "text": "うそっ！？",
+            "bytes": 2161
+          },
+          {
+            "file": "male_genki/surprise_03.opus",
+            "text": "わわっ！",
+            "bytes": 1828
+          }
+        ],
+        "sad": [
+          {
+            "file": "male_genki/sad_01.opus",
+            "text": "うぅ……",
+            "bytes": 2784
+          },
+          {
+            "file": "male_genki/sad_02.opus",
+            "text": "はぁ……",
+            "bytes": 3466
+          },
+          {
+            "file": "male_genki/sad_03.opus",
+            "text": "ごめんね……",
+            "bytes": 4456
+          }
+        ]
+      }
+    }
+  }
+}
